@@ -242,7 +242,6 @@ function renderProfile() {
         <small>SEU PERFIL</small>
         ${renderNameArea()}
         <p>Liga ${LEAGUES[state.league].name} · ${items.owned} de ${items.total} itens do mascote</p>
-        ${state.editingName ? "" : `<button class="button-3d button-3d-light" type="button" data-screen="mascot">${icon("palette-fill")} Personalizar mascote</button>`}
       </div>
     </section>
     <div class="desk-columns">
